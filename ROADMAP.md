@@ -15,8 +15,8 @@ A duração é uma referência, não um prazo obrigatório. Ajuste o ritmo à su
 
 | Semanas | Módulo | Entrega prática | Status |
 |---|---|---|---|
-| 1–4 | Fundamentos de IA e LLMs | Glossário, experimentos e avaliação inicial | Semanas 1–3 concluídas; semana 4 pendente |
-| 5–7 | Prompt engineering e saídas estruturadas | Prompts versionados e validação de JSON | Planejado |
+| 1–4 | Fundamentos de IA e LLMs | Glossário, experimentos e avaliação inicial | **Concluído (4/4 semanas)** |
+| 5–7 | Prompt engineering e saídas estruturadas | Prompts versionados e validação de JSON | Próximo módulo |
 | 8–11 | APIs e integração com aplicações | Serviço de API com tratamento de erros | Planejado |
 | 12–16 | Retrieval-Augmented Generation (RAG) | Busca com respostas fundamentadas e citações | Planejado |
 | 17–20 | Ferramentas, workflows e agentes | Fluxo com ferramentas e limites explícitos | Planejado |
@@ -29,14 +29,15 @@ A duração é uma referência, não um prazo obrigatório. Ajuste o ritmo à su
 
 ## Módulo 1 — Fundamentos de IA e LLMs
 
-As semanas 1, 2 e 3 foram concluídas e documentadas com conteúdo, exercícios, respostas, resultados e correções conceituais.
+**Status: concluído.** As quatro semanas foram estudadas e documentadas com conteúdo, exercícios, respostas, resultados e correções conceituais.
 
 - [Visão geral do Módulo 1](modules/module-01/README.md)
 - [Semana 1 — Fundamentos de LLMs](modules/module-01/week-01.md)
 - [Semana 2 — Tokens, embeddings, contexto e RAG](modules/module-01/week-02.md)
 - [Semana 3 — Transformers, Attention e geração](modules/module-01/week-03.md)
+- [Semana 4 — Limitações, alucinações, avaliação e confiabilidade](modules/module-01/week-04.md)
 
-**Próxima atividade:** Semana 4 — limitações, hallucinations, avaliação e confiabilidade de LLMs.
+**Próxima atividade:** Módulo 2 — Prompt engineering e saídas estruturadas (semanas 5–7).
 
 ## Projeto integrador: AI Operations Assistant
 
