@@ -1,7 +1,7 @@
 # Módulo 1 — Fundamentos de IA e LLMs
 
 **Duração:** semanas 1–4 · **Carga prevista:** 24 horas  
-**Status:** <badge>Concluído — 4/4 semanas</badge>
+**Status:** Concluído — 4/4 semanas
 
 ## Objetivo
 
