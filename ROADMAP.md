@@ -13,19 +13,30 @@ A duração é uma referência, não um prazo obrigatório. Ajuste o ritmo à su
 
 ## Módulos
 
-| Semanas | Módulo | Entrega prática |
-|---|---|---|
-| 1–4 | Fundamentos de IA e LLMs | Glossário e experimentos documentados |
-| 5–7 | Prompt engineering e saídas estruturadas | Prompts versionados e validação de JSON |
-| 8–11 | APIs e integração com aplicações | Serviço de API com tratamento de erros |
-| 12–16 | Retrieval-Augmented Generation (RAG) | Busca com respostas fundamentadas e citações |
-| 17–20 | Ferramentas, workflows e agentes | Fluxo com ferramentas e limites explícitos |
-| 21–23 | Model Context Protocol (MCP) | Servidor ou cliente MCP experimental |
-| 24–28 | Arquitetura de sistemas de IA | ADRs, diagramas e análise de trade-offs |
-| 29–32 | Avaliação, observabilidade e operação | Dataset de avaliação, métricas e logs |
-| 33–35 | Fine-tuning e adaptação de modelos | Análise de decisão e experimento opcional |
-| 36–38 | Segurança, privacidade e governança | Threat model e checklist de controles |
-| 39–40 | Projeto integrador | Versão consolidada do AI Operations Assistant |
+| Semanas | Módulo | Entrega prática | Status |
+|---|---|---|---|
+| 1–4 | Fundamentos de IA e LLMs | Glossário, experimentos e avaliação inicial | Semanas 1–3 concluídas; semana 4 pendente |
+| 5–7 | Prompt engineering e saídas estruturadas | Prompts versionados e validação de JSON | Planejado |
+| 8–11 | APIs e integração com aplicações | Serviço de API com tratamento de erros | Planejado |
+| 12–16 | Retrieval-Augmented Generation (RAG) | Busca com respostas fundamentadas e citações | Planejado |
+| 17–20 | Ferramentas, workflows e agentes | Fluxo com ferramentas e limites explícitos | Planejado |
+| 21–23 | Model Context Protocol (MCP) | Servidor ou cliente MCP experimental | Planejado |
+| 24–28 | Arquitetura de sistemas de IA | ADRs, diagramas e análise de trade-offs | Planejado |
+| 29–32 | Avaliação, observabilidade e operação | Dataset de avaliação, métricas e logs | Planejado |
+| 33–35 | Fine-tuning e adaptação de modelos | Análise de decisão e experimento opcional | Planejado |
+| 36–38 | Segurança, privacidade e governança | Threat model e checklist de controles | Planejado |
+| 39–40 | Projeto integrador | Versão consolidada do AI Operations Assistant | Planejado |
+
+## Módulo 1 — Fundamentos de IA e LLMs
+
+As semanas 1, 2 e 3 foram concluídas e documentadas com conteúdo, exercícios, respostas, resultados e correções conceituais.
+
+- [Visão geral do Módulo 1](modules/module-01/README.md)
+- [Semana 1 — Fundamentos de LLMs](modules/module-01/week-01.md)
+- [Semana 2 — Tokens, embeddings, contexto e RAG](modules/module-01/week-02.md)
+- [Semana 3 — Transformers, Attention e geração](modules/module-01/week-03.md)
+
+**Próxima atividade:** Semana 4 — limitações, hallucinations, avaliação e confiabilidade de LLMs.
 
 ## Projeto integrador: AI Operations Assistant
 
