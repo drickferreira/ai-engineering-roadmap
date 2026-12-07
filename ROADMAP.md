@@ -16,7 +16,7 @@ A duração é uma referência, não um prazo obrigatório. Ajuste o ritmo à su
 | Semanas | Módulo | Entrega prática | Status |
 |---|---|---|---|
 | 1–4 | Fundamentos de IA e LLMs | Glossário, experimentos e avaliação inicial | **Concluído (4/4 semanas)** |
-| 5–7 | Prompt engineering e saídas estruturadas | Prompts versionados e validação de JSON | **Em andamento (Semana 5 concluída)** |
+| 5–7 | Prompt engineering e saídas estruturadas | Prompts versionados, contratos estruturados e validação automatizada | **Em andamento (Semanas 5 e 6 concluídas)** |
 | 8–11 | APIs e integração com aplicações | Serviço de API com tratamento de erros | Planejado |
 | 12–16 | Retrieval-Augmented Generation (RAG) | Busca com respostas fundamentadas e citações | Planejado |
 | 17–20 | Ferramentas, workflows e agentes | Fluxo com ferramentas e limites explícitos | Planejado |
@@ -39,11 +39,12 @@ A duração é uma referência, não um prazo obrigatório. Ajuste o ritmo à su
 
 ## Módulo 2 — Prompt engineering e saídas estruturadas
 
-**Status: em andamento — Semana 5 concluída.**
+**Status: em andamento — Semanas 5 e 6 concluídas.**
 
 - [Semana 5 — Prompt engineering: estrutura, exemplos e avaliação](modules/module-02/week-05.md)
+- [Semana 6 — Structured Outputs, JSON Schema e validação](modules/module-02/week-06.md)
 
-**Próxima atividade:** Semana 6 — Structured Outputs e JSON Schema.
+**Próxima atividade:** Semana 7 — consolidar os conceitos em um projeto TypeScript com contratos estruturados, validação em runtime, testes automatizados e avaliação de cenários sintéticos.
 
 ## Projeto integrador: AI Operations Assistant
 
