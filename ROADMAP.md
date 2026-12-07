@@ -16,7 +16,7 @@ A duração é uma referência, não um prazo obrigatório. Ajuste o ritmo à su
 | Semanas | Módulo | Entrega prática | Status |
 |---|---|---|---|
 | 1–4 | Fundamentos de IA e LLMs | Glossário, experimentos e avaliação inicial | **Concluído (4/4 semanas)** |
-| 5–7 | Prompt engineering e saídas estruturadas | Prompts versionados e validação de JSON | Próximo módulo |
+| 5–7 | Prompt engineering e saídas estruturadas | Prompts versionados e validação de JSON | **Em andamento (Semana 5 concluída)** |
 | 8–11 | APIs e integração com aplicações | Serviço de API com tratamento de erros | Planejado |
 | 12–16 | Retrieval-Augmented Generation (RAG) | Busca com respostas fundamentadas e citações | Planejado |
 | 17–20 | Ferramentas, workflows e agentes | Fluxo com ferramentas e limites explícitos | Planejado |
@@ -37,7 +37,13 @@ A duração é uma referência, não um prazo obrigatório. Ajuste o ritmo à su
 - [Semana 3 — Transformers, Attention e geração](modules/module-01/week-03.md)
 - [Semana 4 — Limitações, alucinações, avaliação e confiabilidade](modules/module-01/week-04.md)
 
-**Próxima atividade:** Módulo 2 — Prompt engineering e saídas estruturadas (semanas 5–7).
+## Módulo 2 — Prompt engineering e saídas estruturadas
+
+**Status: em andamento — Semana 5 concluída.**
+
+- [Semana 5 — Prompt engineering: estrutura, exemplos e avaliação](modules/module-02/week-05.md)
+
+**Próxima atividade:** Semana 6 — Structured Outputs e JSON Schema.
 
 ## Projeto integrador: AI Operations Assistant
 
